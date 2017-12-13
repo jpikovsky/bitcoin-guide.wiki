@@ -26,4 +26,4 @@
 
 14. Princeton Bitcoin Book (https://d28rh4a8wq0iu5.cloudfront.net/bitcointech/readings/princeton_bitcoin_book.pdf)
 
-15. Segwit Wiki (https://github.com/bitcoin/bips/blob/master/bip-0141.mediawiki) - SegWit implementation could be helpful if Bobtail information is appended to blocks in a similar manner
+15. SegWit Wiki (https://github.com/bitcoin/bips/blob/master/bip-0141.mediawiki) - SegWit implementation could be helpful if Bobtail information is appended to blocks in a similar manner
