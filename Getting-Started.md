@@ -11,15 +11,15 @@ Accessing the relevant code can be done via the file explorer interface or comma
 
 Using the terminal, type "ls" to view the contents of the "Home" directory. From there, you can use "cd *dir name*" to navigate to the Bitcoin Cash and BitcoinUnlimited directories. 
 
- #Building Bitcoin ABC
+# Building Bitcoin ABC
 To build the code, all dependencies must be present. The required dependencies for Bitcoin-ABC are libssl, libboost, and libevent. These should be present, but may require update. Once present, building can be done with the following lines.
 
-`./autogen.sh
+`./autogen.sh`
 
-./configure
+`./configure`
 
-make
+`make`
 
-make install`
+`make install`
 
-
+# Building BitcoinUnlimited
