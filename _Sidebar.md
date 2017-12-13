@@ -3,3 +3,4 @@
   * [Background](https://github.com/jpikovsky/bitcoin-guide/wiki/Getting-Started:-Background)
 * [Bobtail](https://github.com/jpikovsky/bitcoin-guide/wiki/Bobtail)
   * [Background](https://github.com/jpikovsky/bitcoin-guide/wiki/Bobtail:-Background)
+* [Helpful Links](https://github.com/jpikovsky/bitcoin-guide/wiki/Helpful-Links)
