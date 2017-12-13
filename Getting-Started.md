@@ -23,3 +23,18 @@ To build the code, all dependencies must be present. The required dependencies f
 `make install`
 
 # Building BitcoinUnlimited
+Navigate to the "bu-src" folder. Run the following command:
+
+`./autogen.sh`
+
+Create a debug directory, either via the file explorer or use the command line ("mkdir debug"). Once inside the debug directory, use the following command
+
+`../configure --enable-debug --disable-hardening`
+
+Once this command, it's time to make the code base. Use the make command with the -j# flag, substituting the number of cores in your machine minus one.
+
+`make -j3 V=1`
+
+
+
+
