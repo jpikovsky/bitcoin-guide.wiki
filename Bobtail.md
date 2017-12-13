@@ -5,6 +5,7 @@ Bobtail is an alternative process for proof-of-work based block discovery propos
 # High-level Overview
 
 Let k = # of samples averaged with Bobtail
+
 Let t = target difficulty
 
 Bobtail involves all miners working together to find these k-lowest samples. When a miner finds a block header that hashes to less that k*t, the miner broadcasts that header to the p2p network. Note: any samples greater than k*t do not need to be broadcast because that sample can't be included with k-1 other samples that average to less than t.
