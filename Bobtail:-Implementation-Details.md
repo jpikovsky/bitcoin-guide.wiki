@@ -1,0 +1,1 @@
+There are a few major areas of the code that need to be altered to accommodate the Bobtail modification.
