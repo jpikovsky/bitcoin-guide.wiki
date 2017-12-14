@@ -38,11 +38,17 @@ Once this command, it's time to make the code base. Use the make command with th
 # Creating the Configuration File
 To run the bitcoin-daemon, you must have an existing configuration file. The file should be located at "~/.bitcoin/bitcoin.conf". The file is hidden, so if you do not see it, remember to use "ls -a" instead of just "ls". 
 If it doesn't exist, you can just create a file called "bitcoin.conf" with the following lines:
-regtest = 1
-server = 1
-discover = 0
-rpcuser = rt
-rpcpassword = rt
+
+``regtest = 1``
+
+``server = 1``
+
+``discover = 0``
+
+``rpcuser = rt``
+
+``rpcpassword = rt``
+
 
 
 # Testing The Code
