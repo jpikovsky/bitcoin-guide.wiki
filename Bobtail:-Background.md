@@ -1,1 +1,0 @@
-Bobtail background
