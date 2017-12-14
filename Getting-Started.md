@@ -66,3 +66,29 @@ This will open the server-side terminal. Now in another terminal, you can run th
 `bitcoin-cli -regtest generate 101`
 
 To generate 101 blocks (coinbase does not get collected after 100 blocks).
+
+
+# Using bitcoin-cli
+To get basic information, you can use these commands:
+
+`getinfo`
+
+`getpeerinfo`
+
+`getmempoolinfo`
+
+`listbanned`
+
+`help [command]`
+
+Basic functions:
+
+`addnode (ip:port) onetry`
+
+`pushtx (ip)`
+
+`clearbanned`
+
+`setban (ip) "add|remove" (time)`
+
+`generate N `
