@@ -1,6 +1,7 @@
 * [Home](https://github.com/jpikovsky/bitcoin-guide/wiki/Home)
 * [Getting Started](https://github.com/jpikovsky/bitcoin-guide/wiki/Getting-Started)
   * [Bitcoin Basics](https://github.com/jpikovsky/bitcoin-guide/wiki/Getting-Started:-Bitcoin-Basics)
+  * [Testing Basics](https://github.com/jpikovsky/bitcoin-guide/wiki/Getting-Started:-Testing-Basics)
 * [Bobtail](https://github.com/jpikovsky/bitcoin-guide/wiki/Bobtail)
   * [Overview](https://github.com/jpikovsky/bitcoin-guide/wiki/Bobtail:-Overview)
   * [Implementation](https://github.com/jpikovsky/bitcoin-guide/wiki/Bobtail:-Implementation)
