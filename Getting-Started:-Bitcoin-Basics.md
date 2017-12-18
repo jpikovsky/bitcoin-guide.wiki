@@ -22,9 +22,12 @@ Create a debug directory, either via the file explorer or use the command line (
 
 `../configure --enable-debug --disable-hardening`
 
-Once this command, it's time to make the code base. Use the make command with the -j# flag, substituting the number of cores in your machine minus one.
+Once this command, it's time to make the code base. Return to the outer directory using `cd ..`. Then, use the make command with the -j# flag, substituting the number of cores in your machine minus one.
 
 `make -j3 V=1`
+
+Expected Output:
+![](https://github.com/jpikovsky/bitcoin-guide/blob/master/images/make%20output%20bu.JPG)
 
 # Creating the Configuration File
 To run the bitcoin-daemon, you must have an existing configuration file. The file should be located at "~/.bitcoin/bitcoin.conf". The file is hidden, so if you do not see it, remember to use "ls -a" instead of just "ls". 
