@@ -16,7 +16,7 @@ Navigate to the "bu-src" folder. Run the following command:
 
 Expected Output:
 
-![autogen output](https://www.dropbox.com/s/y6dn6fuu3ns74ex/autogen%20output.JPG?dl=0)
+![](https://www.dropbox.com/s/y6dn6fuu3ns74ex/autogen%20output.JPG?dl=0)
 
 Create a debug directory, either via the file explorer or use the command line ("mkdir debug"). Once inside the debug directory, use the following command
 
