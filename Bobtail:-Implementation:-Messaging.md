@@ -17,9 +17,3 @@ Currently, there is no need for miners to send out block headers other than as p
 
 ## Relevant Code
 The code needs to be updated to support sending and handling this new type of message. A new message type needs to be added and handled by processMessage() in [[src/main.cpp|https://github.com/BitcoinUnlimited/BitcoinUnlimited/blob/release/src/main.cpp]].
-
-| Tables        |
-| ------------- |
-| col 3 is      | 
-| col 2 is      |
-| zebra stripes |
