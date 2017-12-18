@@ -17,7 +17,6 @@ Navigate to the "bu-src" folder. Run the following command:
 Expected Output:
 
 [![Autogen Output](https://github.com/jpikovsky/bitcoin-guide/blob/master/autogen_output.JPG)]
-[![https://www.youtube.com/watch?v=LDF8bOEqXt4#t=04h18m51s](https://img.youtube.com/vi/LDF8bOEqXt4/0.jpg)]
 
 Create a debug directory, either via the file explorer or use the command line ("mkdir debug"). Once inside the debug directory, use the following command
 
