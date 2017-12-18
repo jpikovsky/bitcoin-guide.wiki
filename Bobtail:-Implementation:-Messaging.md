@@ -19,7 +19,7 @@ Additional info must also be included in this new bobtail message sent out to th
 
 ![Merkle Proofs](https://github.com/jpikovsky/bitcoin-guide/blob/master/images/merkle_proofs.png)
 
-In this image, the green transaction is the one you want to verify is in the Merkle tree (in our case that would be the coinbase transaction). The blue ones are the other hashes that are needed to calculate the hash of the Merkle root. Using the green and block ones, you can calculate all the dotted-blue ones up to the Merkle root and then verify this against the Merkle root also sent in this Bobtail message.
+In this image, the green transaction is the one you want to verify is in the Merkle tree (in our case that would be the coinbase transaction). The blue ones are the other hashes that are needed to calculate the hash of the Merkle root. Using the green and blue ones, you can calculate all the dotted-blue ones up to the Merkle root and then verify this against the Merkle root also sent in this Bobtail message.
 
 ## Relevant Code
 The code needs to be updated to support sending and handling this new type of message. A new message type needs to be added and handled by processMessage() in [[src/main.cpp|https://github.com/BitcoinUnlimited/BitcoinUnlimited/blob/release/src/main.cpp]].
