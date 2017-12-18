@@ -5,4 +5,7 @@
 * [Bobtail](https://github.com/jpikovsky/bitcoin-guide/wiki/Bobtail)
   * [Overview](https://github.com/jpikovsky/bitcoin-guide/wiki/Bobtail:-Overview)
   * [Implementation](https://github.com/jpikovsky/bitcoin-guide/wiki/Bobtail:-Implementation)
+    * [Messaging](https://github.com/jpikovsky/bitcoin-guide/wiki/Bobtail:-Implementation:-Messaging)
+    * [Blocks](https://github.com/jpikovsky/bitcoin-guide/wiki/Bobtail:-Implementation:-Messaging)
+    * [Validation](https://github.com/jpikovsky/bitcoin-guide/wiki/Bobtail:-Implementation:-Validation)
 * [Helpful Links](https://github.com/jpikovsky/bitcoin-guide/wiki/Helpful-Links)
