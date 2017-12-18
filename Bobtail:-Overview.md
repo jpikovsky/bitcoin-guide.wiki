@@ -8,18 +8,7 @@ Bobtail involves all miners working together to find these k-lowest samples. Whe
 
 Miners keep track of the samples they have heard of and check to see if the average of the k-lowest samples is less than t. When the average is less than t, the miner that found the lowest-order sample makes a block and publishes it. The miner must include some extra bobtail with this block, so that it can be properly validated by other nodes when they receive the block.
 
-# Mining
+# Underlying Math
 
-Bobtail should not have much of an effect on mining. ASICs will still be solving the same Proof-of-Work puzzle. The only difference is what samples found by the miner are broadcast to the network. ASICs currently report some block headers greater than the target to their mining pools (to show their mining power), so they should be capable of reporting all samples less than k*t.
-
-# Messaging Overhead
-
-Currently, there is no need for miners to send out block headers other than as part of publishing a valid block. With bobtail, miners need to start sending block headers to the network when they hash to less than k*t. The code needs to be updated to support sending and handling this new type of message.
-
-# Blocks
-
-The published block header can be left as is. However, bobtail information (such as the other k-1 block headers) needs to be appended to the block. This can potentially be done in similar style to SegWit.
-
-# Validation
-
-Block validation also needs to be updated. When a node hears about a new block, it needs to also get the accompanying Bobtail information. Instead of just checking that the block header hashes to less than the target, validation now requires hashing all k headers and checking that the average is less than t.
+Bobtail takes advantage of the fact the increasing sample size decreases variance. Brian Levine and George Bissias did a lot of math proving the effect Bobtail would have on inter-block time variance. They also further verified their new protocol with simulations. For more info on the underlying math, check out their paper at:
+(https://arxiv.org/abs/1709.08750)
