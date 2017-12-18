@@ -12,6 +12,8 @@ The first part of code that would need to get changed is at line 161 of src/mine
 
 ![](https://github.com/jpikovsky/bitcoin-guide/blob/master/images/miner%20payout%20code.JPG)
 
-The other part of the code is found in src/validation.cpp. This part of the code validates the transaction where the miner sends themselves the payout.
+As you can see, this piece of code creates a CMutableTransaction for the coinbase, then does the necessary resizing and signing.
+
+The other part of the code is found in src/validation.cpp. This part of the code validates the transaction where the miner sends themselves the payout. This section of the code essentially finds what the block reward should be in the first line. Then it takes the first transaction in block.vtx[], which is the coinbase transaction, and then compares that to the expected block reward value. If it's greater, then it throws an error because the payout is too high.
 
 ![](https://github.com/jpikovsky/bitcoin-guide/blob/master/images/validation%20payout.JPG)
