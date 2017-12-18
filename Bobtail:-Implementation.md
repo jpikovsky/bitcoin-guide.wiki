@@ -4,7 +4,7 @@ Bobtail should not have much of an effect on mining. ASICs will still be solving
 
 # Messaging
 
-Currently, there is no need for miners to send out block headers other than as part of publishing a valid block. With bobtail, miners need to start sending block headers to the network when they hash to less than k\*t. The code needs to be updated to support sending and handling this new type of message. A new message type needs to be added and handled by processMessage() in src/main.cpp (https://github.com/BitcoinUnlimited/BitcoinUnlimited/blob/release/src/main.cpp).
+Currently, there is no need for miners to send out block headers other than as part of publishing a valid block. With bobtail, miners need to start sending block headers to the network when they hash to less than k\*t. The code needs to be updated to support sending and handling this new type of message. A new message type needs to be added and handled by processMessage() in [[src/main.cpp|https://github.com/BitcoinUnlimited/BitcoinUnlimited/blob/release/src/main.cpp]].
 
 # Blocks
 
