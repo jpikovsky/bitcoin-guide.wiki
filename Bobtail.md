@@ -4,3 +4,4 @@ Bobtail is an alternative process for proof-of-work based block discovery propos
 
 Here's a video of Brian Levine explaining Bobtail at the 2017 Scaling Bitcoin Conference at Stanford:
 https://www.youtube.com/watch?v=LDF8bOEqXt4#t=04h18m51s
+[![https://www.youtube.com/watch?v=LDF8bOEqXt4#t=04h18m51s](https://img.youtube.com/vi/LDF8bOEqXt4/0.jpg)](https://www.youtube.com/watch?v=LDF8bOEqXt4#t=04h18m51s)
