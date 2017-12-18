@@ -16,7 +16,7 @@ Navigate to the "bu-src" folder. Run the following command:
 
 Expected Output:
 
-[![Autogen Output](https://github.com/jpikovsky/bitcoin-guide/blob/master/autogen_output.JPG)]
+![Autogen Output](https://github.com/jpikovsky/bitcoin-guide/blob/master/autogen_output.JPG)
 
 Create a debug directory, either via the file explorer or use the command line ("mkdir debug"). Once inside the debug directory, use the following command
 
