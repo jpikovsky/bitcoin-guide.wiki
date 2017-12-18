@@ -8,3 +8,5 @@ Implementing Bobtail requires an additional SegWit-style structure. Essentially,
 ## Relevant Code
 Developing this additional structure will require similar changes as were made in SegWit. For reference, examine the SegWit pull request:
 https://github.com/bitcoin/bips/blob/master/bip-0141.mediawiki#Commitment_structure
+
+These changes can potentially be made in src/primitives, which contains other relevant classes like `block.h` and `block.cpp`.
