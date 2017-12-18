@@ -43,4 +43,5 @@ If it doesn't exist, you can just create a file called "bitcoin.conf" with the f
 
 ``rpcpassword = rt``
 
-
+Bitcoin Conf File and Terminal Location:
+![](https://github.com/jpikovsky/bitcoin-guide/blob/master/images/bitcoin%20conf.JPG)
