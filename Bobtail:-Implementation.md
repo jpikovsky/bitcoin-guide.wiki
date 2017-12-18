@@ -1,15 +1,14 @@
+# Mining
+
+Bobtail should not have much of an effect on mining. ASICs will still be solving the same Proof-of-Work puzzle. The only difference is what samples found by the miner are broadcast to the network. ASICs currently report some block headers greater than the target to their mining pools (to show their mining power), so they should be capable of reporting all samples less than k\*t.
+
 # Messaging
 
-A new message type needs to be added and handled by processMessage() in src/main.cpp (https://github.com/BitcoinUnlimited/BitcoinUnlimited/blob/release/src/main.cpp).
+Currently, there is no need for miners to send out block headers other than as part of publishing a valid block. With bobtail, miners need to start sending block headers to the network when they hash to less than k\*t. The code needs to be updated to support sending and handling this new type of message. A new message type needs to be added and handled by processMessage() in src/main.cpp (https://github.com/BitcoinUnlimited/BitcoinUnlimited/blob/release/src/main.cpp).
 
 # Blocks
 
-One potential way of appending this Bobtail information is to do it similar to SegWit. See the SegWit pull request for reference (https://github.com/bitcoin/bips/blob/master/bip-0141.mediawiki)
-
-# Validation
-
-Block validation is in src/validation.cpp (https://github.com/bitcoin/bitcoin/blob/master/src/validation.cpp)
-The most relevant function to examine is probably `CheckBlock`.
+The published block header can be left as is. However, bobtail information (such as the other k-1 block headers) needs to be appended to the block. This can potentially be done in similar style to SegWit. See the SegWit pull request for reference (https://github.com/bitcoin/bips/blob/master/bip-0141.mediawiki)
 
 # Coinbase Payouts
 
@@ -21,4 +20,10 @@ This part of the code is responsible for creating the coinbase payout. Essential
 
 The other part of the code is found in validation.cpp:
 https://github.com/bitcoin/bitcoin/blob/470c730e3fa9d1120dda1de2d433304023c8aa78/src/validation.cpp#L1819
-This part of the code validates the transaction where the miner sends themselves the payout. 
+This part of the code validates the transaction where the miner sends themselves the payout.
+
+
+# Validation
+
+Block validation also needs to be updated. When a node hears about a new block, it needs to also get the accompanying Bobtail information. Instead of just checking that the block header hashes to less than the target, validation now requires hashing all k headers and checking that the average is less than t. Block validation is in src/validation.cpp (https://github.com/bitcoin/bitcoin/blob/master/src/validation.cpp)
+The most relevant function to examine is probably `CheckBlock`.
