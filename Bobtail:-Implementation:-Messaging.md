@@ -4,7 +4,7 @@
 
 ## Overview
 
-Currently, there is no need for miners to send out block headers other than as part of publishing a valid block. With bobtail, miners need to start sending block headers to the network when they hash to less than k\*t. To determine what this new message needs to contain, we first need to look at the bitcoin block header in [[src/primitive/block.h|https://github.com/BitcoinUnlimited/BitcoinUnlimited/blob/release/src/primitives/block.h]]. Graphically, a header looks like:
+Currently, there is no need for miners to send out block headers other than as part of publishing a valid block. With bobtail, miners need to start sending block headers to the network when they hash to less than k\*t. To determine what this new message needs to contain, we first need to look at the bitcoin block header in [[src/primitives/block.h|https://github.com/BitcoinUnlimited/BitcoinUnlimited/blob/release/src/primitives/block.h]]. Graphically, a header looks like:
 
 | Header |
 | --- |
