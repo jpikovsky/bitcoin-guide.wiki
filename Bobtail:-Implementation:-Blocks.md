@@ -8,6 +8,8 @@ Implementing Bobtail requires the broadcast of additional information about the 
 There are a few possible ways to do it, but they should not significantly alter the structures that are essential. For inspiration, we can look to how the developers implemented SegWit. In this change, signatures were removed from the transactions and stored in a different way to create space for additional spaces.
 This changed kept the block header and structure the same, but it allowed the block t be broadcast through the network with an extra information. This is also discussed in the "Messaging" section. 
 
+![](https://news.bitcoin.com/wp-content/uploads/2017/10/segwit-coin-explained-1024x506-1024x506.png)
+
 ## Relevant Code
 Developing this additional structure will require similar changes as were made in SegWit. For reference, examine the SegWit pull request:
 https://github.com/bitcoin/bips/blob/master/bip-0141.mediawiki#Commitment_structure
