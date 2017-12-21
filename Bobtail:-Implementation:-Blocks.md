@@ -3,7 +3,10 @@
 *Note: This wiki refers to the Bitcoin Unlimited code base. This info could still be helpful for working on other versions of Bitcoin, but code may be in different areas.*
 
 ## Overview
-Implementing Bobtail requires an additional SegWit-style structure. Essentially, the block header and structure will remain the same, but it will be broadcast through the network with an extra extended block that contains the addresses of all the supports who were among the k values that helped the block to be published. This is also discussed in the "Messaging" section. 
+Implementing Bobtail requires the broadcast of additional information about the supports who helped find the block, and should be compensated in the next block that gets published. Their addresses and the additional information needs to get passed to miners who will begin looking for the next proof. 
+
+There are a few possible ways to do it, but they should not significantly alter the structures that are essential. For inspiration, we can look to how the developers implemented SegWit. In this change, signatures were removed from the transactions and stored in a different way to create space for additional spaces.
+This changed kept the block header and structure the same, but it allowed the block t be broadcast through the network with an extra information. This is also discussed in the "Messaging" section. 
 
 ## Relevant Code
 Developing this additional structure will require similar changes as were made in SegWit. For reference, examine the SegWit pull request:
@@ -12,7 +15,7 @@ https://github.com/bitcoin/bips/blob/master/bip-0141.mediawiki#Commitment_struct
 These changes can potentially be made in src/primitives, which contains other relevant classes like `block.h` and `block.cpp`.
 
 
-# SegWit-style Change
+## SegWit-style Change
 A potential strategy for implementing this additional information is following the format of the SegWit change. In SegWit, the developers added an additional field to the transactions, called the witness field. This field contains the signatures, and it is after the transaction outputs and before the nLockTime. 
 ![](https://github.com/jpikovsky/bitcoin-guide/blob/master/images/segwit1.JPG)
 As you can see above, in transactions.h, there is a new field for the witness data.
