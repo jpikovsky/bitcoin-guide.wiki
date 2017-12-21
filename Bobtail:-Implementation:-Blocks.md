@@ -15,7 +15,7 @@ https://github.com/bitcoin/bips/blob/master/bip-0141.mediawiki#Commitment_struct
 These changes can potentially be made in src/primitives, which contains other relevant classes like `block.h` and `block.cpp`.
 
 
-## SegWit-style Change
+## Approaches to Modification
 A potential strategy for implementing this additional information is following the format of the SegWit change. In SegWit, the developers added an additional field to the transactions, called the witness field. This field contains the signatures, and it is after the transaction outputs and before the nLockTime. 
 
 ![](https://github.com/jpikovsky/bitcoin-guide/blob/master/images/segwit1.JPG)
