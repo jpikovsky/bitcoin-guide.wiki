@@ -23,7 +23,7 @@ Then select "Use an existing virtual hard drive file" and click the folder icon 
 
 After selecting the hard disk, we'd also recommend going into Setting > System > Processor and increasing the number of CPUs. This will help with building the code.
 
-![](https://github.com/jpikovsky/bitcoin-guide/blob/master/images/vm_setup3.PNG)
+![](https://github.com/jpikovsky/bitcoin-guide/blob/master/images/vm_setup4.PNG)
 
 Now you should be all set to begin using this VM. You can select it from the VM Manager, and hit the green "Start" arrow at the top menu. The login credentials are:
 username: jimbob
