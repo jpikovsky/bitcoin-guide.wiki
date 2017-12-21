@@ -1,3 +1,17 @@
+# Intro
+
+Bobtail could potentially be implemented as a hard fork or as a soft fork.
+
+Hard Fork: A permanent divergence in the block chain, commonly occurs when non-upgraded nodes can’t validate blocks created by upgraded nodes that follow newer consensus rules.
+
+Soft Fork: A softfork is a change to the bitcoin protocol wherein only previously valid blocks/transactions are made invalid. Since old nodes will recognise the new blocks as valid, a softfork is backward-compatible.
+
+For more information, check out https://bitcoin.org/en/developer-guide#consensus-rule-changes and https://en.bitcoin.it/wiki/Softfork
+
+Many of the Bobtail implementation details would be similar for either a hard or a soft fork, but for the sake of consistency this guide will talk about changes in terms of a soft fork.
+
+Here's a summary of how to implement Bobtail as soft fork by Brian Levine: https://github.com/jpikovsky/bitcoin-guide/blob/master/bobtail-softfork.pdf
+
 # Mining
 
 Bobtail should not have much of an effect on mining. ASICs will still be solving the same Proof-of-Work puzzle. The only difference is what samples found by the miner are broadcast to the network. ASICs currently report some block headers greater than the target to their mining pools (to show their mining power), so they should be capable of reporting all samples less than k\*t.
