@@ -11,12 +11,16 @@ https://umass.box.com/s/kh93c6o3m5hv7ioz928qsffo3ljsay2m
 
 To use our VM, open VirtualBox and click "New". You will be prompted for a Name, Type, and Version for this VM. Give it some meaningful name and choose Linux and Ubuntu (64 bit). 
 ![](https://github.com/jpikovsky/bitcoin-guide/blob/master/images/vm_setup1.PNG)
+
 Next, you will choose the amount of memory for this VM. You'll likely want more than the default 512 MB if you're going to be building the bitcoin code. We used 4096 MB and VirtualBox also allows you to update this size later.
 ![](https://github.com/jpikovsky/bitcoin-guide/blob/master/images/vm_setup2.PNG)
+
 Then select "Use an existing virtual hard drive file" and click the folder icon to find the downloaded Ubuntu-Unlimited-ABC-disk002.vmdk file. Select this file and click Create.
 ![](https://github.com/jpikovsky/bitcoin-guide/blob/master/images/vm_setup3.PNG)
+
 After selecting the hard disk, we'd also recommend going into Setting > System > Processor and increasing the number of CPUs. This will help with building the code.
 ![](https://github.com/jpikovsky/bitcoin-guide/blob/master/images/vm_setup3.PNG)
+
 Now you should be all set to begin using this VM. You can select it from the VM Manager, and hit the green "Start" arrow at the top menu. The login credentials are:
 username: jimbob
 password: toor
