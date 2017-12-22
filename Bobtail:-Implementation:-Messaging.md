@@ -19,7 +19,7 @@ With Bobtail if a newly discovered proof is smaller than at least one of the  k-
 
 To validate a proof announcement, a peer requires two more values: a support and an address for depositing rewards. To express these values and tie them securely to the proof, the announcement includes:
 
-A null data transaction that states the high order 4-bytes of a support (sufficient for matching) and a 20-byte address for depositing rewards; i.e., OP_RETURN 24 0x<support><address>. 
+A null data transaction that states the high order 4-bytes of a support (sufficient for matching) and a 20-byte address for depositing rewards; i.e., OP_RETURN 24 0x\<support\>\<address\>. 
 
 The values required to prove that the data transaction is represented by the Merkle Tree root stated in the header. These Merkle proofs can be expressed with 352 bytes for today's blocks (growing to  512 bytes for a block with 65,535 transactions). 
 
