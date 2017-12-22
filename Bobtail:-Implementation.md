@@ -35,5 +35,5 @@ The other part of the code is found in [[src/validation.cpp|https://github.com/b
 
 # Validation
 
-Block validation also needs to be updated. When a node hears about a new block, it needs to also get the accompanying Bobtail information. Instead of just checking that the block header hashes to less than the target, validation now requires hashing all k headers and checking that the average is less than t. Block validation is in [[src/validation.cpp|https://github.com/bitcoin/bitcoin/blob/master/src/validation.cpp]].
+Block validation also needs to be updated. When a node hears about a new block, it needs to also look at the accompanying Bobtail information. Instead of just checking that the block header hashes to less than the target, validation now requires hashing all k headers and checking that the average is less than t. Block validation is in [[src/validation.cpp|https://github.com/bitcoin/bitcoin/blob/master/src/validation.cpp]].
 The most relevant function to examine is probably `CheckBlock`.
