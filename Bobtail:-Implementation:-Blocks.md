@@ -3,6 +3,11 @@
 *Note: This wiki refers to the Bitcoin Unlimited code base. This info could still be helpful for working on other versions of Bitcoin, but code may be in different areas.*
 
 ## Overview
+
+When the mean of k proofs are below a target t, a block B will be mined. This block is announced by the miner of the first order proof (i.e., the proof that hashes to the smallest value). The INV of each of the k-1 associated proofs is listed as an addendum to the block announcement; alternatively, the INV of each proof could be expressed as a Graphene message.  Any missing proofs are requested by the neighboring peer.
+
+Miners that have not upgraded will validate the block. The reason is that the the header of the Bobtail block is the proof with the lowest hash value, i.e., the first order statistic. The first order statistic will always be less than the  difficulty stated in the header. The reason is that the mean of a set of k values must be greater than or equal to the lowest value in the set. 
+
 Implementing Bobtail requires the broadcast of additional information about the supports who helped find the block, and should be compensated in the next block that gets published. Their addresses and the additional information needs to get passed to miners who will begin looking for the next proof. 
 
 There are a few possible ways to do it, but they should not significantly alter the structures that are essential. For inspiration, we can look to how the developers implemented SegWit. In this change, signatures were removed from the transactions and stored in a different way to create space for additional spaces.
